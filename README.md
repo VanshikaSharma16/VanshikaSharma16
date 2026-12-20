@@ -7,7 +7,7 @@
 
 ## 🛠 Tech stack
 
-**Backend:** Java · Spring Boot · Node.js · Express · Go · PHP\
+**Backend:** Java · Spring Boot · Node.js · PHP\
 **Frontend:** Angular · React · JavaScript\
 **Databases:** Oracle · PostgreSQL · MySQL · MongoDB\
 **Security & cloud:** Keycloak · OpenID Connect (OIDC) · FAPI · AWS · OpenShift\
