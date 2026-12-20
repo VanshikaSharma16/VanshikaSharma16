@@ -20,8 +20,8 @@
 ## 🚀 Featured projects
 
 **[4 in a Row](https://github.com/VanshikaSharma16/4InARow)** · [▶ play live](https://4inarow-frontend.vercel.app)\
-Real-time multiplayer Connect Four with matchmaking, a strategy bot and a leaderboard.\
-`Go` `WebSockets` `React` `MongoDB`
+Real-time multiplayer Connect Four with matchmaking, a minimax bot, reconnects and a leaderboard.\
+`Go` `WebSockets` `React` `MongoDB` `CI`
 
 **[Mayuri Canteen](https://github.com/VanshikaSharma16/canteen-management-system-mern-stack)**\
 Food ordering system: menu, cart, payment and order status.\
@@ -36,8 +36,8 @@ Books, issuing and fines, with student and teacher dashboards.\
 `PHP` `MySQL`
 
 **[Task Tracker](https://github.com/VanshikaSharma16/task-tracker-react)** · [▶ live](https://task-tracker-react-kappa.vercel.app)\
-A clean, simple task manager.\
-`React`
+Task manager with priorities, due dates, filters, search and undo.\
+`React` `Jest` `CI`
 
 ## 🧠 Problem solving
 
