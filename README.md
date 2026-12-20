@@ -19,8 +19,6 @@
 
 ## 🚀 Featured projects
 
-<a href="https://4inarow-frontend.vercel.app"><img src="4inarow.png" alt="4 in a Row game screenshot" width="420" align="right"></a>
-
 **[4 in a Row](https://github.com/VanshikaSharma16/4InARow)** · [▶ play live](https://4inarow-frontend.vercel.app)\
 Real-time multiplayer Connect Four with matchmaking, a strategy bot and a leaderboard.\
 `Go` `WebSockets` `React` `MongoDB`
@@ -40,8 +38,6 @@ Books, issuing and fines, with student and teacher dashboards.\
 **[Task Tracker](https://github.com/VanshikaSharma16/task-tracker-react)** · [▶ live](https://task-tracker-react-kappa.vercel.app)\
 A clean, simple task manager.\
 `React`
-
-<br clear="right">
 
 ## 🧠 Problem solving
 
