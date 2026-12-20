@@ -7,11 +7,11 @@
 
 ## 🛠 Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,angular,react,nodejs,express,js,go,php,mongodb,mysql,postgres,aws,git,postman&perline=15" alt="Java, Spring Boot, Angular, React, Node.js, Express, JavaScript, Go, PHP, MongoDB, MySQL, PostgreSQL, AWS, Git, Postman">
-</p>
-
-**Also:** Keycloak · OpenID Connect (OIDC) · FAPI · OpenShift · Oracle · JIRA
+**Backend:** Java · Spring Boot · Node.js · Express · Go · PHP\
+**Frontend:** Angular · React · JavaScript\
+**Databases:** Oracle · PostgreSQL · MySQL · MongoDB\
+**Security & cloud:** Keycloak · OpenID Connect (OIDC) · FAPI · AWS · OpenShift\
+**Tools:** Git · Postman · JIRA
 
 ## 💼 Experience
 
