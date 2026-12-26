@@ -23,7 +23,7 @@
 Real-time multiplayer Connect Four with matchmaking, a minimax bot, reconnects and a leaderboard.\
 `Go` `WebSockets` `React` `MongoDB` `CI`
 
-**[Mayuri Canteen](https://github.com/VanshikaSharma16/canteen-management-system-mern-stack)**\
+**[Mayuri Canteen](https://github.com/VanshikaSharma16/canteen-management-system-mern-stack)** · [▶ live](https://mayuri-canteen.vercel.app)\
 Food ordering system: menu, cart, payment and order status.\
 `MERN`
 
