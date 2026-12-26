@@ -24,8 +24,8 @@ Real-time multiplayer Connect Four with matchmaking, a minimax bot, reconnects a
 `Go` `WebSockets` `React` `MongoDB` `CI`
 
 **[Mayuri Canteen](https://github.com/VanshikaSharma16/canteen-management-system-mern-stack)** · [▶ live](https://mayuri-canteen.vercel.app)\
-Food ordering system: menu, cart, payment and order status.\
-`MERN`
+Canteen ordering app with customer accounts, live order tracking and a kitchen dashboard for staff.\
+`React` `Node.js` `Express` `MongoDB` `CI`
 
 **[Gmail Pin](https://github.com/VanshikaSharma16/gmail-priority-pinner-extension)**\
 Chrome extension that pins important emails to the top of Gmail.\
